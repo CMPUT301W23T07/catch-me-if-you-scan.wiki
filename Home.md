@@ -8,4 +8,11 @@ Welcome to the catch-me-if-you-scan wiki!
 * ImYosrii : Yosri Swidan
 * rileyzilka01 : Riley Zilka
 
+---
+## Project Part 2 ##
+* [CRC](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/CRC#our-crc)
+* Story Board
+
+
+
 
