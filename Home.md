@@ -13,6 +13,8 @@ Welcome to the catch-me-if-you-scan wiki!
 * [CRC](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/CRC#our-crc)
 * Story Board
 
+---
+## [Records of meeting outside of lab](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/MEETINGS) ##
 
 
 
