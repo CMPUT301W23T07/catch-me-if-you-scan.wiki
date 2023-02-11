@@ -1,7 +1,7 @@
 Welcome to the catch-me-if-you-scan wiki!
 
 ### Our members include...
-* markjuli : Mark Julius Abraha
+* markjuli : Mark Julius Abraham
 * AMD-Bull : Mohammad-Sajjad Ahmadi
 * charliekim2 : Charlie Kim
 * Flying-Kimbo : Jay Kim
