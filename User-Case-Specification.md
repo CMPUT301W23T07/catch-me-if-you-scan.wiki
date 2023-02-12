@@ -49,7 +49,7 @@ US 06.01.01  | As a player, I want to see a map of geo-locations of nearby QR co
 US 06.02.01  | As a player, I want to see how far the code is away from me.
 
 
-## Searching
+## Scoring
 Code          | Description
 ------------- | -------------
 US 07.01.01 | As a player, I want to see game-wide high scores of all players.
