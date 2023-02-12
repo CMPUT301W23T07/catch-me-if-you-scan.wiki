@@ -1,1 +1,1 @@
-CMPUT 301 | W2023 | Project
+This is the _Catch Me If You Scan_ wiki. [Wiki home](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki)
