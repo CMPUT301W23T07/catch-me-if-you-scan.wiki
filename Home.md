@@ -1,4 +1,4 @@
-# Welcome to the Catch Me If You Scan wiki!
+# Welcome to the _Catch Me If You Scan_ wiki!
 
 ### Our members include...
 * markjuli : Mark Julius Abraham
