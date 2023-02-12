@@ -22,5 +22,5 @@ Attendance: Mohammad, Riley, Charlie, Yosri, Mark
 
 **Meeting concluded: 3:20pm**
 ***
-## Feb 9, 2023 (3 hours) ##
+## Feb 9, 2023 ##
 Jay and Yosri met for 3 hours to complete object-oriented analysis
