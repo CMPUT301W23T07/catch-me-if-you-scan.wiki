@@ -10,6 +10,7 @@
 
 ---
 ## Project Part 2 ##
+* [User Case Specifications](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/CRC#our-crc)
 * [CRC](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/CRC#our-crc)
 * Story Board
 
