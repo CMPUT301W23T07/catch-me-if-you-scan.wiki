@@ -5,7 +5,7 @@ Attendance: Mohammad, Riley, Charlie, Yosri, Mark
 
 ### Notes ###
 
--Discussing project part 2
+* Discussing project part 2
 ### Deliverables ###
 1. Finished setting up the backlog, will add the user stories
     * Primary Assigned -> Yosri, Mark, Charlie, Extras
