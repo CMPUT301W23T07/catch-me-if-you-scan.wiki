@@ -46,6 +46,7 @@ US 05.02.01 | As a player, I want to search for nearby QR codes by using geoloca
 Code          | Description
 ------------- | -------------
 US 06.01.01  | As a player, I want to see a map of geo-locations of nearby QR codes.
+US 06.02.01  | As a player, I want to see how far the code is away from me.
 
 
 ## Searching
