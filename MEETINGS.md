@@ -1,14 +1,14 @@
 # Meetings so far (Ordered by date and outside of lab)... #
 
-## Feb 7, 2023
+## Feb 7, 2023 ##
 **Begin: 2:45pm**
 
 Attendance: Mohammad, Riley, Charlie, Yosri, Mark
 
-### Notes: ###
+### Notes ###
 
 -Discussing project part 2
-### Deliverables: ###
+### Deliverables ###
 1. Finished setting up the backlog, will add the user stories
     * Primary Assigned -> Yosri, Mark, Charlie, Extras
 
