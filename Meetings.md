@@ -1,5 +1,3 @@
-# Meetings so far (Ordered by date and outside of lab)... #
-
 ## Feb 7, 2023 ##
 **Begin: 2:45pm**
 
