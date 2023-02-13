@@ -22,3 +22,22 @@ Attendance: Mohammad, Riley, Charlie, Yosri, Mark
 ***
 ## Feb 9, 2023 ##
 Jay and Yosri met for 3 hours to complete object-oriented analysis
+***
+## Feb 12, 2023 ##
+**Begin: 3:00 pm**
+
+Attendance: Everyone
+
+### Notes ###
+* Finished the CRC, Storyboard, and UI mockup
+
+### Deliverables ###
+1. Finished the CRC
+    * Done by Jay
+2. Finished the storyboard
+    * User stories done by Jay, Mark, Yosrii
+    * Flowchart done by Charlie
+3. Finished the UI mockup
+    * UI frames done by everyone
+
+**End: 10:30 pm**
