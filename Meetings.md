@@ -43,5 +43,6 @@ Attendance: Everyone
 
 3. Finished the UI mockup
     * UI frames done by everyone
+    * Descriptions and mockup page by Yosri
 
 **End: 10:30 pm**
