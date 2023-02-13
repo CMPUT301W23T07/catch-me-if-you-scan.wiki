@@ -32,12 +32,15 @@ Attendance: Everyone
 * Finished the CRC, Storyboard, and UI mockup
 
 ### Deliverables ###
+
 1. Finished the CRC
     * Done by Jay
+
 2. Finished the storyboard
     * Rough sketch done by Charlie
     * User stories done by Jay, Mark, Yosrii
     * Flowchart done by Charlie
+
 3. Finished the UI mockup
     * UI frames done by everyone
 
