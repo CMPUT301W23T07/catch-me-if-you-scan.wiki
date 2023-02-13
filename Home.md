@@ -13,7 +13,8 @@
 * [User Case Specifications](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/User-Case-Specification)
 * [CRC Cards](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/CRC-Cards)
 * [UI Mockup](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/UI-Mockup)
-* Story Board
+* [Story Board](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/Storyboard)
+* [Work Distribution]
 
 ---
 ## [Records of meeting outside of lab](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/MEETINGS) ##
