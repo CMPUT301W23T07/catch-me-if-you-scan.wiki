@@ -6,5 +6,5 @@
 <br>
 <br>
 
-# Final StoryBoard  (may be change)
+# Final StoryBoard  (may be changed)
 ![Group_16](https://user-images.githubusercontent.com/66914036/218374414-507b2cb7-7d56-427e-a9e2-9dfe26a824d9.png)
