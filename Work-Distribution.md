@@ -2,7 +2,7 @@
 
 ## Charlie
 ### UI mockup
-* Created various UI frames, such as the signup page, QR code info, comments, etc.
+* Created various UI frames - signup page, QR code info, comments, etc.
 ### Storyboard
 * Drew up a rough sketch, organized the flowchart
 ### Backlog
