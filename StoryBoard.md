@@ -7,4 +7,7 @@
 <br>
 
 # Final StoryBoard  (may be changed)
+
+The image here is pretty high quality, you just need to zoom in to read the text
+
 ![Untitled](https://user-images.githubusercontent.com/112927312/218376545-07adb1ae-b404-4177-a4fd-19506787a588.png)
