@@ -46,3 +46,14 @@ Attendance: Everyone
     * Descriptions and mockup page by Yosri
 
 **End: 10:30 pm**
+
+***
+## Febuary 23 2023 ## 
+Meeting began from 1:30 pm
+Charlie, Mark, and Jay
+	Jay and Mark worked together for 6.5 hours.
+	Charlie worked together with Mark and Jay for 3 hours.
+
+	Progress: Made our scanner that could also track the geolocation. We made a new activity.
+
+***
