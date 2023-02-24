@@ -19,6 +19,7 @@
 ---
 ## [Records of meeting outside of lab](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/MEETINGS) ##
 ## [Code Standards used in this project](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/Code-Standards) ##
+## [Issue creation and pull requests](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/Issue-creation-and-pull-requests) ##
 
 
 
