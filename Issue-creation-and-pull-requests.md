@@ -8,7 +8,8 @@
 4. Add a relevant label to the Issue
 5. Select the "catch-me-if-you-scan" project as the project of the issue (this will be automatically added to the project planning board).
 6. Then select "Submit new issue".
-7. Afterwards, view your new issue and under "Development" on the right sidebar, select "Create a branch" highlighted in blue to create a new branch associated with the new issue. 
+7. Once you have selected the "catch-me-if-you-scan" project for the issue, click on the dropdown for the project and add a "priority" tag, a "size" tag and also attach it to a status label.
+8. Afterwards, view your new issue and under "Development" on the right sidebar, select "Create a branch" highlighted in blue to create a new branch associated with the new issue. 
 
 
 ## Before a Pull Request
