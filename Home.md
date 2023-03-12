@@ -18,7 +18,7 @@
 
 ---
 ## Project Part 3 ##
-* [UML]
+* [UML](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/UML)
 
 ---
 ## [Records of meeting outside of lab](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/MEETINGS) ##
