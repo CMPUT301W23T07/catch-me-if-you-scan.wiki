@@ -286,3 +286,37 @@ New business:
 * Group: N/A
 
 **End: 4:27pm**
+
+### March 16, 2023
+**Start: 4:00 pm**
+
+In attendance: Mark, Jay, Charlie, Moh
+
+Notes: 
+
+- Went over the project backlog and reprioritized issues and user stories.
+- Discussed approaches to various issues:
+    - How to store images - byte array?
+    - testing
+    - how to display users who scanned the same code
+    - querying the database, seeing if a given code was already scanned
+    - codes that are scanned multiple times - how to store duplicate scans?
+        - duplicate scans have their own photo and location
+        - if duplicates are scanned in close vicinity to eachother, only display code there once
+        - OR, only allow the first user to upload a location/photo. other users simply get the points/ can see they scanned it
+        - this way the top QR codes can be associated with one user, making it more of a competition
+        - if code has been scanned already, grey out photo/location buttons in submission - don't update them in the database
+    - timestamps for comments, photos
+    - see users by region - country, province, city
+        - discussed classes/collections for region
+        - user provides their region (or chooses not to)
+
+Jay: working on image storage
+
+Mark: looking into unit testing, making mock data
+
+Moh: Testing API/Backend
+
+Charlie: storing/displaying duplicate codes - probably go with first user uploads only location/photo
+
+**End: 5:15 pm**
