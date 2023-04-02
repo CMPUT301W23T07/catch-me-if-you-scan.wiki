@@ -21,6 +21,13 @@
 * [UML](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/UML)
 
 ---
+
+## Project Part 4 ##
+* [UML](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/UML)
+* [UI Mockup](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/UI-Mockup)
+* [Story Board](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/Storyboard)
+
+---
 ## [Records of meeting outside of lab](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/MEETINGS) ##
 ## [Code Standards used in this project](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/Code-Standards) ##
 ## [Issue creation and pull requests](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/Issue-creation-and-pull-requests) ##
