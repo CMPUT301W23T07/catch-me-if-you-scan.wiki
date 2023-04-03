@@ -1,10 +1,10 @@
-# UI Mockup Part 1
+# Part 1 UI Mockup 
 
 ![image](https://user-images.githubusercontent.com/66914036/218371595-0c2eb301-77c4-453b-8271-60b6c3e80e12.png)
 ![image](https://user-images.githubusercontent.com/66914036/218373471-15370273-25a6-4ec3-9a00-4049de4381fe.png)
 
 
-# UI Mockup Part 4
+# Part 4 UI Mockup
 
 ![image](https://user-images.githubusercontent.com/66914036/229388410-1f1c41fc-e44f-401d-b521-76614dd28fd1.png)
 ![image](https://user-images.githubusercontent.com/66914036/229388451-e1b21baa-06ab-40b8-a940-cbd9f8c01cce.png)
