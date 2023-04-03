@@ -6,7 +6,7 @@
 <br>
 <br>
 
-# Part 1 StoryBoard (may be changed)
+# Part 1 StoryBoard
 
 The image here is pretty high quality, you just need to zoom in to read the text
 
