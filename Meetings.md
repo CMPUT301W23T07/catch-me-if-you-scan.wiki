@@ -59,6 +59,51 @@ Notes:
 
 ***
 
+## March 14, 2023 ##
+
+**Begin: 5:05pm**
+
+Attendence: Everyone
+
+Notes: 
+* Went through the demo
+* Discussed all completed user stories
+* Talked about updating UML, Mockup etc
+
+**End: 5:35pm**
+
+## March 21, 2023 ##
+
+**Begin: 5:10pm**
+
+Attendence: Everyone
+
+Notes: 
+* Went over old business and new business
+* Went over completed user stories
+* Discussed testing and code coverage techniques
+    * Working on more testing before using github actions
+* Talked about class separation
+
+**End: 5:25pm**
+
+***
+
+## March 28, 2023 ##
+
+**Begin: 4:55pm**
+
+Attendence: Everyone
+
+Notes: 
+* Discussed github actions
+    * Got help figuring out how to make the action
+    * Issues with gradle
+* Discussed user story work division
+* Discussed Old business and new business.
+
+**End: 5:30pm**
+
 # Group Meetings #
 
 ## Febuary 7, 2023 ##
@@ -271,7 +316,7 @@ Old business:
 * Jay: Worked on more functionality for the submission activity, working on compression and types
 * Moh: Research and development
 * Charlie: Worked a bit on the Monster controller and API, and visual system.
-* Yosri: Finished the scoring system and is worked on the visual system. Planned other systems
+* Yosri: Finished the scorring system and is worked on the visual system. Planned other systems
 
 Reflection:
 * Working on a wide variety of tasks instead of specific focused tasks
@@ -289,36 +334,116 @@ New business:
 
 ***
 
-## March 16, 2023
-**Start: 4:00 pm**
+## March 14, 2023 ##
 
-In attendance: Mark, Jay, Charlie, Moh
+**Begin: 3:00pm**
 
-Notes: 
+Attendance: Mohammad, Riley, Charlie, Yosri, Mark, Jay
 
-- Went over the project backlog and reprioritized issues and user stories.
-- Discussed approaches to various issues:
-    - How to store images - byte array?
-    - testing
-    - how to display users who scanned the same code
-    - querying the database, seeing if a given code was already scanned
-    - codes that are scanned multiple times - how to store duplicate scans?
-        - duplicate scans have their own photo and location
-        - if duplicates are scanned in close vicinity to eachother, only display code there once
-        - OR, only allow the first user to upload a location/photo. other users simply get the points/ can see they scanned it
-        - this way the top QR codes can be associated with one user, making it more of a competition
-        - if code has been scanned already, grey out photo/location buttons in submission - don't update them in the database
-    - timestamps for comments, photos
-    - see users by region - country, province, city
-        - discussed classes/collections for region
-        - user provides their region (or chooses not to)
+Notes:
+* Preparing for demo
+    * This weeks work is primarily demo and cleanup
+    * Discussing the bugs we need to know
+    * Did some thorough testing
+* Discussed general work that was done
+* Explored Mockito options
+* Discussed better version control habits than what we have been doing
 
-Jay: working on image storage
+Old business:
+* Riley: Fixed and semi finished the leaderboard and map, completely redesigned and made the UML, creating testing and docs, for all the classes he created
+* Mark: Did intent testing for most of the classes, created some unit tests, added docs to everything, helped on submission activity, compression for Jays part, helped Yosri with database stuff, helped with UML
+* Jay: Worked on submission activity, connected to DB, got Monster creation finished. Attempted some camera testing but found various issues with that.
+* Moh: Worked on User and Monster controllers, fixed asynchronous data requests issue. Researched CURD and database interaction, helped with javadoc
+* Charlie: Completed a basic visual system, worked on the submission activity. Created the view monster fragment for future work.
+* Yosri: Worked on User and Monster class (comments, tests), connected profile fragment to the user inclduing login functions, worked on database fixes.
 
-Mark: looking into unit testing, making mock data
+Reflection:
+* Do not leave lots of work for the last moment
+* Prioritize all interacting functionalities first
+* Try and meet in person for Group Work
+* Work on better commits for git, better PR reviews.
+* One person works on Gradle at once (most important file)
 
-Moh: Testing API/Backend
+New business:
+* Riley: Going to try and finish the leaderboard functionalities and hook it up to the database
+* Mark: If we go through the Mockito route, write new tests, buff the testing for all classes, refactor classes that may be too big. Help wherever is needed
+* Jay: Do some finishing touches on submission activity, write tests cases, comments class
+* Moh: Fix the backend controller code (CRUD), finish the connection between Monster and User. Helping all around
+* Charlie: Continue working on the visual system, beef it up, adding comments to the MonsterViewFragment class, integrating monster view fragment.
+* Yosri: Finish up the profile fragment, connect it to the monster view
+* Group: Efficiency
 
-Charlie: storing/displaying duplicate codes - probably go with first user uploads only location/photo
+**End: 4:17pm**
 
-**End: 5:15 pm**
+*** 
+
+## March 21, 2023 ##
+
+**Begin: 3:45pm**
+
+Attendance: Mohammad, Riley, Charlie, Yosri, Mark, Jay
+
+Notes:
+* Went over current app status
+* Discussed issues for the week
+* Code and documentation responsibilities
+* Tone down some features, remove others.
+
+Old business:
+* Riley: Worked on the map search, adjusted UML to reflect changes, bug fixed
+* Mark: Refactored some of the tests, added time clauses for different device testing
+* Jay: Coordinated Monster submission with Moh, created comment class, tried to link user and monster on the front end
+* Moh: Created the Monster and User relationship, bug fixed, adjusted controller and db
+* Charlie: Worked to improve the visual system
+* Yosri: Worked with Jay fixing the submission page, discussed database issues and future plans with Moh
+
+Reflection:
+* Better pull request information for the reviewer
+* Better review of the pull request so that unintentional code changes aren't merged
+
+New business:
+* Riley: Going to be working mainly on the leaderboard, tackling the different views to get more user stories done. Establishing real backend connection with users and monsters
+* Mark: Refactoring of the submission activity, write tests for the submission activity.
+* Jay: Add more javadovs to the submission activity, learn some ways to add new comments. Wants to do something pretty
+* Moh: Add locationEnabled to the Monster and controller, working on backend for comments. 
+* Charlie: Working on the visual system, get the comments working on the view monster fragment. Put it into place!
+* Yosri: Finish the profile fragment, connected with monster fragment, showing the list of scanned monsters. Functionality for removing a monster.
+* Group: DOCS!
+
+**End: 4:05pm**
+
+***
+
+## March 28, 2023 ##
+
+**Begin: 2:45pm**
+
+Attendance: Mohammad, Riley, Charlie, Yosri, Mark, Jay
+
+Notes:
+* Talked about the Deployment target dropdown file messing up builds and getting pushed accidentally
+* Discussed division of remaining user stories
+
+Old business:
+* Riley: Worked on the leaderboard, added the Monster filter, added the functionality to click on User and working on Monster implementation. Made user and Monster parcelable for fragment data transfer
+* Mark: Helped Charlie and Jay do the dialog fragment for the comment functionality, including class, logic, confirmation. Set up the tests to properly work using a mock user, worked on github action
+* Jay: Worked with mark and charlie on the comment functionality, doing some front end touch ups now, made an app logo. Vectorized logo
+* Moh: Worked on the comment controller, and database stuff including fixing issues, reviewed pull requests.
+* Charlie: Worked on monster fragment including comment class and the visual system.
+* Yosri: Worked on the profile page adding the list and the UI, added the search functionality for the monsters.
+
+Reflection:
+* Bad pushes including files that shouldnt be there
+
+New business:
+* Riley: Completely finish leaderboard including all related user stories and functionalities, kill all bugs, also finish the map and clean it up for proper functionality. IF time permits, assign rankings to the monsters. Also implement clicking on a monster on the map.
+* Mark: Work on developing Unit tests for the majoriyt of the App, also edit the intent testings using a try and except.
+* Jay: Setup the emulator to use the laptop camera for testing. Assist with comments if needed. Continue working on front end, also update UML
+* Moh: Write tests for controller classes, make sure documentation is up to standard. Bug fix.
+* Charlie: Complete the monster fragment after comment controller is done. Finish the visual system.
+* Yosri: Finish the profile fragment, add delete functionality. Work on the wiki, to update and finish deliverables.
+* Group: General documentation, testing and deliverable checks.
+
+**End: 3:10pm**
+
+***
