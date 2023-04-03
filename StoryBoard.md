@@ -10,3 +10,6 @@ The image here is pretty high quality, you just need to zoom in to read the text
 
 
 # Part 4 StoryBoard
+
+![Frame 32 (1)](https://user-images.githubusercontent.com/112927312/229620668-24523ae8-ebba-4e11-80f7-f155f9befeba.png)
+
