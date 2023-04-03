@@ -25,7 +25,7 @@
 ## Project Part 4 ##
 * [UML](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/UML4)
 * [UI Mockup](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/UI-Mockup#part-4-ui-mockup)
-* [Story Board](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/StoryBoard4)
+* [Story Board](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/Storyboard)
 
 ---
 ## [Records of meeting outside of lab](https://github.com/CMPUT301W23T07/catch-me-if-you-scan/wiki/MEETINGS) ##
